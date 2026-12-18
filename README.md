@@ -140,3 +140,15 @@ Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um 
 O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
 
 Bons estudos, e vem com a gente. 🚀
+
+## 🛡️ Especialização em Cibersegurança (Desafio DIO)
+
+Este fork evolui o **DIO Agent** para atuar como um mentor de cibersegurança (AppSec / Blue Team), especializado em análise de vulnerabilidades e revisão de código seguro usando apenas arquivos Markdown.
+
+### O que foi adicionado / atualizado
+- **Nova skill:** `skills/vulnerability-analysis/SKILL.md` (e `README.md`) para identificar falhas, explicar riscos e sugerir correções (foco em OWASP Top 10 e SQL Injection).
+- **Base de conhecimento:** `agent/knowledge/security-basics.md` com fundamentos de SQL Injection, consultas parametrizadas, menor privilégio e monitoramento.
+- **Persona ajustada:** `agent/persona.md` atualizado com o papel de mentor de cibersegurança.
+- **Registro no agente:** `AGENTS.md` atualizado com a nova skill e a nova base de conhecimento.
+- **Exemplo prático:** `app.py` demonstrando um login vulnerável a SQL Injection e a versão corrigida com consulta parametrizada (`?`).
+
